@@ -1,33 +1,35 @@
-(Go for the feelings not the spellings cuz I am really bad at it..)
+# Super Mario – Python/Pygame Project
 
-# Super-Mario
-Mario using python
+A small Python project that recreates elements of a classic side-scrolling platform game using **Pygame**. The original README describes it as a team project and credits guidance from Amit Kumar (CETPA Infotech, Lucknow).
 
-Yeahhh...!!, that good old legend game is Back 
+## Technologies
 
+- **Python 3**
+- **Pygame**
+- Python standard-library modules: `random` and `math`
 
-Super Mario is the world's most famous game, You maybe from any age group but you would know about super mario.
-I tried to mimic that madness if the game using Python.
-I thank Mr Amit Kumar Sir (CETPA Infotech Lucknow) for guiding me in this project.
-It was really one of my dream projects. 
-I am being a little too lazy but github says Wow max 100 files only so despite of distributing the files I decided to upload it on my drive and share a link connection to it.
-The file is not that big just 12.4 MB so you may Download and run it.
-Make sure to check the path of the data file before running the project.
+## Game controls
 
-# URL:-https://drive.google.com/drive/folders/1byP6yPO8GWbOxzRtpIaq0c-oG5aqFQlg?usp=sharing
+The original project documentation lists:
+- **Arrow keys** – movement
+- **Z** – jump
 
-Libraries requred :-
-1. Pygame (Documentation:-https://www.pygame.org/docs/)
-2. Random (Documentation:- https://docs.python.org/3/library/random.html)
-3. Math (Documentation:- https://docs.python.org/3/library/math.html)
+Confirm the controls in the source before use, as the project is no longer maintained.
 
-install these libraries before running the code 
+## Assets and setup
 
-Open the main file and run it in order to play the game the file is in gamelib folder.
+The original README states that some game assets were hosted separately because of GitHub's file-count limit at the time. The historical resource link is:
 
-Jumps from z and controls from arrow
+[Original Google Drive assets](https://drive.google.com/drive/folders/1byP6yPO8GWbOxzRtpIaq0c-oG5aqFQlg?usp=sharing)
 
-This project was one of the toughest projects and my first project while working in a team.
-It taught me a lot and I am sure it will increase your knowledge too.
+The original notes place the main game file in the `gamelib/` directory and warn that asset paths may need to be adjusted. Review the source and asset paths before running the game.
 
-# Enjoyyy..... :)
+Install Pygame in the Python environment if it is not already available:
+
+```bash
+python -m pip install pygame
+```
+
+## Project status
+
+This is a historical learning project. It is not actively maintained, and its external asset dependency and runtime compatibility have not been recently verified.
